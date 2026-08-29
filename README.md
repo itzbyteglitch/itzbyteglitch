@@ -231,6 +231,38 @@ A cyberpunk-inspired personal portfolio featuring interactive animations, certif
 
 ---
 
+<div align="center">
+
+## 🧾 ReceiptFlow
+
+### *Private AI-Powered Receipt Management*
+
+<a href="https://github.com/itzbyteglitch/ReceiptFlow">
+<img src="https://img.shields.io/badge/SOURCE-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://receiptflow.itzbyteglitch.qzz.io">
+<img src="https://img.shields.io/badge/LIVE%20DEMO-111111?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+`React` · `TypeScript` · `Cloudflare Workers` · `D1` · `OpenRouter` · `AI Vision`
+
+A private receipt dashboard that extracts structured data from receipt images, organizes purchases by category, and provides editing, filtering, bulk deletion, and PDF/Excel export.
+
+<br/>
+
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white"/>
+<img src="https://img.shields.io/badge/D1-F38020?style=for-the-badge&logo=cloudflare&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenRouter-000000?style=for-the-badge&logo=openrouter&logoColor=white"/>
+
+</div>
+
+---
+
 # 🧰 Tech Arsenal
 
 ### 💻 Languages
