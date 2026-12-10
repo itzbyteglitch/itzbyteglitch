@@ -165,6 +165,6 @@ Ethical Hacking · OSINT · Linux Security · Reverse Engineering · Network Sec
 
 **Never Stop Learning.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=160&section=footer&color=gradient&customColorList=12,20,24,30" width="100%" alt="Animated footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=160&section=footer&color=0:6A00FF,50:9D00FF,100:D000FF" width="100%" alt="Animated footer"/>
 
 </div>
